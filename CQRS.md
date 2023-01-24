@@ -40,5 +40,5 @@ Adding new items will be synchronised with the reading DBs that the end user wil
 
 # Links
 
-https://martinfowler.com/bliki/CQRS.html
+https://martinfowler.com/bliki/CQRS.html  
 https://youtu.be/pUGvXUBfvEE
