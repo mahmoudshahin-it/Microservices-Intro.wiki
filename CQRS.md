@@ -28,7 +28,7 @@ Replication delay (slow synchronisation).
 Extra complexity.
 Code duplication.  
 
-Use case(s)
+# Use case(s)
 
 Use case 1: Netflix
 Adding movies/ series.
@@ -38,7 +38,7 @@ Adding new items will be synchronised with the reading DBs that the end user wil
 **_TODO:: More use cases can be added_**
 
 
-Links
+# Links
 
 https://martinfowler.com/bliki/CQRS.html
 https://youtu.be/pUGvXUBfvEE
